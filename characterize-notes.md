@@ -58,17 +58,15 @@ Hai trường hợp này ghi lại cách hàm xử lý dữ liệu ngoài bảng
 
 Commit `480cfb3` chỉ thêm tệp test. Mã tính giá và các test cũ giữ nguyên. Khi chạy `node check-exercise.mjs laundry-api` trong `ex4` ở mốc này, kết quả là **12/12 mục đạt**.
 
-### Tự kiểm từ bản nộp chung
+### Tự kiểm từ hai repo
 
-Nhánh `main` chứa cả mã và hai tệp nộp. Bộ chấm yêu cầu lịch sử mã kết thúc ở commit thêm test. Đặt bản sao repo trong thư mục `ex4` của gói bài tập rồi chạy các lệnh sau bằng Git Bash từ thư mục gốc của bản sao. Git sẽ mở mốc mã cần chấm trong một thư mục riêng.
+Trong thư mục `ex4` của gói bài tập, đặt tệp `characterize-notes.md` cạnh `check-exercise.mjs`. Dùng đường dẫn trong `repo-link.md` để sao chép repo mã `CNTT1_AIDD_Session14_Ex4_Code` vào thư mục `laundry-api`. Giữ thư mục `.git` để bộ chấm kiểm tra ba commit trên `main`.
 
 ```bash
-git worktree add --detach ../kiem-tra/laundry-api 480cfb3
-cp characterize-notes.md ../kiem-tra/
-node ../check-exercise.mjs ../kiem-tra/laundry-api
+node check-exercise.mjs laundry-api
 ```
 
-### Chạy từng lệnh trong thư mục mã của gói bài tập
+### Chạy từng lệnh trong `laundry-api`
 
 ```bash
 node ../check.mjs red test/pricing-characterization.test.js
